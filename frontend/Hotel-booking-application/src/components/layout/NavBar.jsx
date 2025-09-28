@@ -37,7 +37,12 @@ const NavBar = () => {
 							<NavLink className="nav-link" aria-current="page" to={"/browse-all-rooms"}>
 								Browse all rooms
 							</NavLink>
+
 						</li>
+						<li>
+                            <NavLink className="nav-link" aria-current="page" to={"/add-rooms"}>
+                                       Add rooms
+                            </NavLink></li>
 
 						{isLoggedIn && userRole === "ROLE_ADMIN" && (
 							<li className="nav-item">
